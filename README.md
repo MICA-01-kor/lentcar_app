@@ -1,50 +1,30 @@
-# Welcome to your Expo app 👋
+RENTCARAPP- AI컨텍스트 기반의 지능형 모빌리티 렌트카 서비스
+사용자의 대화 맥락과 상황을 이해하여 차량 추천 및 그 밖의 서비스를 지원하는 애플리케이션입니다.
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+맥락 기반 맞춤형 차량 추천: 단순 필터링이 아닌 사용자의 목적(부모님 동반, 주말 여행 등)을 AI가 분석하여 적합한 차량 스펙을 제안
 
-## Get started
+동적 일정 및 대여 조건 최적화: 대화 도중 사용자의 요청에 따라 앱 내부 상태(날짜, 장소)가 동적으로 변경
 
-1. Install dependencies
+기술 스택
 
-   ```bash
-   npm install
-   ```
+FRONTEND - React Native, Expo, TypeScript
+AI Engine - LM Studio(gemma-3-4b-it), RAG Architecture
+Icons & UI Tailwind CSS / StyleSheet
 
-2. Start the app
+실행 방법
 
-   ```bash
-   npx expo start
-   ```
+# 1. 저장소 클론
+git clone https://github.com/MICA-01-kor/lentcarapp.git
 
-In the output, you'll find options to open the app in a
+# 2. 의존성 라이브러리 설치
+npm install
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+# 3. Expo 서버 실행
+npx expo start
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+* 주의: AI 기능을 테스트하려면 index.tsx 내의 LM_STUDIO_PC_IP를 본인의 로컬 PC IP로 수정
 
-## Get a fresh project
 
-When you're ready, run:
 
-```bash
-npm run reset-project
-```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
